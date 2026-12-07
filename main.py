@@ -2,7 +2,17 @@
 """One-Line Memecoin Pitch entry: writes the $DEBUG pitch line to /output/entry.txt."""
 import os
 
-PITCH = "$DEBUG: minted every time a programmer explains their code to a rubber duck — supply grows daily, but so does the price, because the duck keeps nodding."
+COIN = "$DEBUG"
+
+HOOK = "minted every time a programmer explains their code to a rubber duck"
+
+TWIST = (
+    "supply grows daily, but so does the price, "
+    "because the duck keeps nodding."
+)
+
+# The judged text is the coin, its hook and its twist in one line: 152 characters.
+PITCH = f"{COIN}: {HOOK} — {TWIST}"
 
 
 def main() -> None:
